@@ -1,55 +1,295 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Something's Akilan</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akilan | Personal Website</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
   <style>
-    /* CSS goes here. It decides how things look. */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #0b1020;
+      color: white;
+      min-height: 100vh;
+      padding: 40px 20px;
+      transition: background 0.5s ease;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    /* Navigation */
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 80px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 800;
+      color: #a78bfa;
+    }
+
+    nav a {
+      color: #aaa;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    /* Hero section */
+
+    .hero {
+      margin-bottom: 65px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #211b3b;
+      color: #c4b5fd;
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
     h1 {
-      color: maroon;
-      
+      font-size: clamp(38px, 7vw, 65px);
+      line-height: 1.2;
+      margin-bottom: 20px;
     }
-    body {
-      font-family: system-ui, sans-serif;
-      margin: 2rem;
+
+    .highlight {
+      background: linear-gradient(90deg, #a78bfa, #38bdf8);
+      -webkit-background-clip: text;
+      color: transparent;
     }
-    body {
-  font-family: "Poppins", sans-serif;
-}
-    #clear
-    
+
+    .intro {
+      color: #a1a1aa;
+      font-size: 16px;
+      max-width: 600px;
+      line-height: 1.9;
+      margin-bottom: 30px;
+    }
+
+    /* Buttons */
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      border: none;
+      padding: 13px 22px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #boom {
+      background: linear-gradient(90deg, #8b5cf6, #3b82f6);
+      color: white;
+    }
+
+    #clear {
+      background: #1e293b;
+      color: white;
+      border: 1px solid #334155;
+    }
+
+    button:hover {
+      transform: translateY(-4px);
+      filter: brightness(1.2);
+    }
+
+    button:active {
+      transform: scale(0.95);
+    }
+
+    /* Interest cards */
+
+    .section-title {
+      font-size: 24px;
+      margin-bottom: 25px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: #151d30;
+      border: 1px solid #29344b;
+      padding: 25px;
+      border-radius: 16px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #8b5cf6;
+      background: #1c2540;
+    }
+
+    .emoji {
+      font-size: 35px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 17px;
+    }
+
+    .card p {
+      color: #9ca3af;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    /* Footer */
+
+    footer {
+      margin-top: 80px;
+      padding-top: 25px;
+      border-top: 1px solid #29344b;
+      color: #64748b;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    /* Mobile */
+
+    @media (max-width: 650px) {
+      nav {
+        margin-bottom: 55px;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      body {
+        padding: 25px 18px;
+      }
+    }
+
   </style>
 </head>
+
 <body>
-  <!-- HTML goes here. It decides what's on the page. -->
-  <h1>Hello! I'm Akilan </h1>
-  <p>I like taekwondo, running and tech. I love eating.kf jcj jsbck  uhsn hsuhsu ujm hs csm  hcsb hduajd a uguj  jfh w jfhj b  fwuhwj🥋 </p>
-  <h3>Things I like:</h3>
-  <ul>
-    <li>Taekwondo</li>
-    <li>Chocolate</li>
-    <li>Building/Crafts</li>
-  </ul>
-  <a href= "https://www.youtube.com">My favourite website</a>
-  <button>BOOMS!</button>
-  <button id= "clear">Reverse</button>
-  
+
+  <div class="container">
+
+    <nav>
+      <div class="logo">AKILAN.</div>
+      <a href="https://www.youtube.com" target="_blank">My favourite website ↗</a>
+    </nav>
+
+    <section class="hero">
+
+      <span class="tag">👋 About me</span>
+
+      <h1>
+        Hey, I'm <span class="highlight">Akilan.</span>
+      </h1>
+
+      <p class="intro">
+        I'm a student who loves technology, sports and creating things.
+        Whether it's learning to code, running or practising Taekwondo,
+        I'm always looking for something new to explore.
+      </p>
+
+      <div class="buttons">
+        <button id="boom">Change color</button>
+        <button id="clear">↩ Reset</button>
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2 class="section-title">Things I'm into.</h2>
+
+      <div class="cards">
+
+        <div class="card">
+          <div class="emoji">🥋</div>
+          <h3>Taekwondo</h3>
+          <p>
+            Practising martial arts, improving my technique
+            and becoming a better athlete.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="emoji">🏃</div>
+          <h3>Running</h3>
+          <p>
+            Building endurance, exploring new routes
+            and challenging myself.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="emoji">💻</div>
+          <h3>Technology</h3>
+          <p>
+            Learning programming, exploring cybersecurity
+            and building cool projects.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <footer>
+      Built with HTML, CSS & JavaScript · © 2026 Akilan
+    </footer>
+
+  </div>
 
   <script>
-    // JavaScript goes here. It makes things happen.
-    const button = document.querySelector("button")
-button.addEventListener("click", () => {
-  document.body.style.background = "coral"
-})
-  const button2 = document.querySelector("#clear")
-button2.addEventListener("click", () => {
-  document.body.style.background = "white"
-})
 
+    const boomButton = document.querySelector("#boom");
+const clearButton = document.querySelector("#clear");
+
+boomButton.addEventListener("click", () => {
+  document.body.style.background =
+    "linear-gradient(135deg, #450a0a, #800000, #b91c1c)";
+});
+
+clearButton.addEventListener("click", () => {
+  document.body.style.background = "#0b1020";
+});
   </script>
+
 </body>
 </html>
